@@ -1,3 +1,5 @@
+
+
 # Perplexity Search MCP
 
 [![smithery badge](https://smithery.ai/badge/@arjunkmrm/perplexity-search)](https://smithery.ai/server/@arjunkmrm/perplexity-search)
@@ -18,9 +20,10 @@ The server provides a `search` tool with the following input parameters:
 
 ## Configuration
 
-### Environment Variables
-
-- `PERPLEXITY_API_KEY`: Your Perplexity API key (required)
+- `perplexityApiKey` (required): Your Perplexity API key
+- `model` (optional): Perplexity model to use (`sonar` or `sonar-pro`). Defaults to `sonar-pro`.
+- `maxTokens` (optional): Maximum tokens for response. Defaults to `8192`.
+- `temperature` (optional): Temperature for response generation. Defaults to `0.2`.
 
 ## Response Format
 
@@ -31,4 +34,4 @@ The response from the `search` tool includes:
 
 ## License
 
-MIT 
+MIT
